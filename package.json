@@ -1,0 +1,50 @@
+{
+  "name": "pi-meta-fix",
+  "version": "1.0.0",
+  "description": "Pi extension fix for Muse Spark compaction - strips illegal tool_choice values (only auto supported by api.meta.ai)",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "meta",
+    "muse-spark",
+    "compaction",
+    "tool_choice",
+    "fix"
+  ],
+  "license": "MIT",
+  "author": "Bakr Bagaber <bakr@bakr.dev>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bakr-bagaber/pi-meta-fix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bakr-bagaber/pi-meta-fix/issues"
+  },
+  "homepage": "https://github.com/bakr-bagaber/pi-meta-fix#readme",
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/meta-fix/index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.84.0",
+    "@types/node": "^26.3.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
